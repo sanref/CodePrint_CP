@@ -1,0 +1,13 @@
+C:\fer\Proyects\CodePrint\Data\bin\Debug\HelperData.dll.config
+C:\fer\Proyects\CodePrint\Data\bin\Debug\HelperData.dll
+C:\fer\Proyects\CodePrint\Data\bin\Debug\HelperData.pdb
+C:\fer\Proyects\CodePrint\Data\obj\Debug\HelperData.csproj.CoreCompileInputs.cache
+C:\fer\Proyects\CodePrint\Data\obj\Debug\HelperData.dll
+C:\fer\Proyects\CodePrint\Data\obj\Debug\HelperData.pdb
+C:\fer\Proyects\CodePrint\Data\obj\Debug\HelperData.csproj.AssemblyReference.cache
+D:\fer\Proyects\CodePrint\Data\bin\Debug\HelperData.dll.config
+D:\fer\Proyects\CodePrint\Data\bin\Debug\HelperData.dll
+D:\fer\Proyects\CodePrint\Data\bin\Debug\HelperData.pdb
+D:\fer\Proyects\CodePrint\Data\obj\Debug\HelperData.csproj.CoreCompileInputs.cache
+D:\fer\Proyects\CodePrint\Data\obj\Debug\HelperData.dll
+D:\fer\Proyects\CodePrint\Data\obj\Debug\HelperData.pdb
